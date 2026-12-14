@@ -1,0 +1,1 @@
+{"description":"A flour-dusted kitchen robot proudly hoists a hilariously lopsided sourdough loaf. Writes entry.png (1024x1024) to $MAKEFUN_OUTPUT_DIR or /output.","license":"MIT","name":"loaf-achieved-robot","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
